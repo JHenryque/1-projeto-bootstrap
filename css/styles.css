@@ -1,10 +1,12 @@
 /* ESTILOS GERAIS */
 * {
   color: #25282e;
+  background: rgb(189, 211, 230);
 }
 
-a, i {
-  transition: .5s;
+a,
+i {
+  transition: 0.5s;
   text-decoration: none;
 }
 
@@ -20,21 +22,21 @@ a, i {
 .btn {
   text-decoration: none;
   background-color: #25282e;
-  color: #FFF;
+  color: #fff;
   padding: 7px 18px;
   border-radius: 0;
 }
 
 .btn:hover {
   background-color: #333;
-  color: #FFF;
+  color: #fff;
 }
 
 /* HEADER */
 #header {
   text-align: center;
   padding: 20px;
-  border-bottom: 1px solid #CCC;
+  border-bottom: 1px solid #ccc;
 }
 
 #header p {
@@ -69,13 +71,13 @@ a, i {
 /* MAIN IMAGE */
 .main-image {
   height: 400px;
-  background-image: url('../img/g_1.jpg');
+  background-image: url("../img/g_1.jpg");
   margin-bottom: 30px;
   position: relative;
 }
 
 .main-image-info {
-  background-color: #FFF;
+  background-color: #fff;
   padding: 25px;
   position: absolute;
   left: 25px;
@@ -84,23 +86,23 @@ a, i {
 
 /* GALLERY */
 #img-2 {
-  background-image: url('../img/g_2.jpg');
+  background-image: url("../img/g_2.jpg");
 }
 
 #img-3 {
-  background-image: url('../img/g_3.jpg');
+  background-image: url("../img/g_3.jpg");
 }
 
 #img-4 {
-  background-image: url('../img/g_4.jpg');
+  background-image: url("../img/g_4.jpg");
 }
 
 #img-5 {
-  background-image: url('../img/g_5.jpg');
+  background-image: url("../img/g_5.jpg");
 }
 
 #img-6 {
-  background-image: url('../img/g_6.jpg');
+  background-image: url("../img/g_6.jpg");
 }
 
 #gallery-container h1 {
@@ -110,7 +112,7 @@ a, i {
 #gallery-container h1,
 #gallery-container .col-md-6,
 #gallery-container .col-xs-12 {
- margin-bottom: 50px;
+  margin-bottom: 50px;
 }
 
 .small-image-container {
@@ -120,7 +122,7 @@ a, i {
 
 /* FOOTER */
 footer {
-  border-top: 1px solid #CCC;
+  border-top: 1px solid #ccc;
   height: 250px;
   padding: 30px;
 }
