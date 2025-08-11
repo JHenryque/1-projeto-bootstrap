@@ -1,7 +1,10 @@
 /* ESTILOS GERAIS */
 * {
   color: #25282e;
-  background: rgb(189, 211, 230);
+}
+
+body {
+  background: rgb(153, 157, 160);
 }
 
 a,
